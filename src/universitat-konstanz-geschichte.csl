@@ -12,11 +12,9 @@
     </author>
     <category citation-format="note"/>
     <category field="history"/>
-    <summary>
-      Citation style for the Department of History at the University of Konstanz, based on the "Vademecum für das Geschichtsstudium an der Universität Konstanz" (supports German and English). 
+    <summary>Citation style for the Department of History at the University of Konstanz, based on the "Vademecum für das Geschichtsstudium an der Universität Konstanz" (supports German and English). 
       Uses full bibliographic details on first citation and a short format (author, short title, page numbers) for subsequent citations.
-      Template: "Theologie und Philosophie".
-    </summary>
+      Template: "Theologie und Philosophie".</summary>
     <updated>2026-09-06T13:00:42+00:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a
       Creative Commons Attribution-ShareAlike 3.0 License</rights>
@@ -111,9 +109,9 @@
         <text variable="publisher-place"/>
         <text variable="publisher"/>
       </group>
-    <text macro="year-date"/>
-  </group>
-</macro>
+      <text macro="year-date"/>
+    </group>
+  </macro>
   <macro name="locator">
     <group delimiter=" ">
       <label variable="locator" form="short"/>
@@ -128,7 +126,7 @@
   </macro>
   <macro name="volume-year-date">
     <group prefix=" ">
-      <text variable="volume" />
+      <text variable="volume"/>
       <text macro="year-date" prefix=" (" suffix=")"/>
     </group>
   </macro>
